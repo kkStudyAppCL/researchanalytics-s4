@@ -13,7 +13,7 @@ const firebaseConfig = {
   appId: "1:202183394894:web:f07153775bce17b0e8251f",
   measurementId: "G-7ZH9K3XC4C"
 };
-const ADMIN_EMAILS = ["teacher@example.com"];
+const ADMIN_EMAILS = ["adminkkcampus@gmail.com"];
 // Firebase App Check (README, Part E): makes the database answer only this website.
 // Paste your reCAPTCHA v3 SITE key here (leave as is to switch App Check off).
 const APPCHECK_SITE_KEY = "PASTE_RECAPTCHA_V3_SITE_KEY";
